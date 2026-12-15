@@ -1,11 +1,11 @@
 cask "flexctl" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.1.1"
-  sha256 arm:          "ffd3a8131449adcc57f55ba6c6fa49a39860f0cf867126acf95c4d424f6ffb3f",
-         intel:        "ffd3a8131449adcc57f55ba6c6fa49a39860f0cf867126acf95c4d424f6ffb3f",
-         arm64_linux:  "8c151646fa961cfb71e09b0b76eeb706d7aaab3c68df10ad356834e4d204058d",
-         x86_64_linux: "560720b9f6770cdffa61a41df31081cef0a6c0eeff08e57ab407250c3348bf3d"
+  version "0.1.2"
+  sha256 arm:          "e7eb150eb218fd9591ccaa7a729fe27ff097d57d3d40c4df37bb2baa1e15383d",
+         intel:        "e7eb150eb218fd9591ccaa7a729fe27ff097d57d3d40c4df37bb2baa1e15383d",
+         arm64_linux:  "d849fef76f6a48e4b62e25a636d769fb63c2cee7f74692d3d3c20852c046ea87",
+         x86_64_linux: "6a5fe0488fcb26bf4f285f71e51488d3432e4799fa8ae581d181f3f16f70a9fd"
 
   on_macos do
     url "https://github.com/narrowstacks/flexdrum/releases/download/v#{version}/flexctl-#{version}-macos.zip"

@@ -1,11 +1,11 @@
 cask "flexdrum" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.1.1"
-  sha256 arm:          "e35c8c58901cc6241321bbceaa236beb8fcaeefa8f5379d75554c76bb67553df",
-         intel:        "e35c8c58901cc6241321bbceaa236beb8fcaeefa8f5379d75554c76bb67553df",
-         arm64_linux:  "9fc3f1f8aea1cbbcfdb4f4af9bc06096fcd69491638e7a2129589bc756f0adfa",
-         x86_64_linux: "711fc376430980d64e7d8695f4d33aa25029e11294c2697be3c3faa9a711aacf"
+  version "0.1.2"
+  sha256 arm:          "a8bd0b07111c22437bf8616bc43c25853c2f000145d8726ad7522f6383189425",
+         intel:        "a8bd0b07111c22437bf8616bc43c25853c2f000145d8726ad7522f6383189425",
+         arm64_linux:  "40fd872ec61dcc0f570759c603811c7aef3b1ffe4357fb2ff67ea15dd4c26afe",
+         x86_64_linux: "405f792fe622398e7a67f1b7038a54d71e0cea82eea104fa9c78596f9f48d402"
 
   on_macos do
     url "https://github.com/narrowstacks/flexdrum/releases/download/v#{version}/Flexdrum-#{version}-macos.dmg"
